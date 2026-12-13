@@ -9,6 +9,7 @@ into a running, verified Open5GS + UERANSIM network.
 - Architecture: [docs/architecture.md](docs/architecture.md)
 - Implementation and how to run: [docs/implementation.md](docs/implementation.md)
 - Testing and evaluation: [docs/testing.md](docs/testing.md)
+- Team plan: [docs/project-plan.md](docs/project-plan.md)
 
 ```bash
 pip install -r requirements.txt
@@ -16,6 +17,15 @@ python -m unittest discover -s tests -t .                                    # o
 python -m src.provisioning.agent --no-llm --intent tests/intents/two_ues.json  # scripted baseline
 python -m src.provisioning.agent "Create a 5G network with two UEs"          # LLM agent
 ```
+
+## AI usage
+AI tools are used in this project and disclosed as allowed by the course.
+- Every commit or PR that contains AI-generated code or text says so
+  (commit trailer `Co-Authored-By: <tool>` or a note in the PR description).
+- The member who submits AI-assisted work has reviewed, tested and understood it
+  and can explain it in the presentation.
+- Tools used: Claude (Anthropic) – starter code, tests, documentation drafts.
+  Members add other tools here if they use them.
 
 ---
 
